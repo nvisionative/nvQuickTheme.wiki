@@ -1,2 +1,2 @@
-## Introduction
+### Introduction
 nvQuickTheme is a basic theme building framework and dev environment. It was created with minimalism in mind. DNN Themes are typically loaded with bloat, which can make theming a pain, and for someone new to DNN, almost impossible. This documentation will outline basic usage, modification, and advanced usage of this framework and environment.
