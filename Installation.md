@@ -1,5 +1,3 @@
-## Installation
-
 ### Clone Repository
 The dev environment is setup to be run directly in a DNN instance under: `Portals\_default\Skins\[your theme name]`. Setup your empty Skin folder and clone our repo to that.
 
