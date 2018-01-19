@@ -1,0 +1,40 @@
+Make sure you have navigated to your project root within your node command line. From this point you can use several commands. There are 3 main dev commands, and then several smaller commands for more granular control.
+## Main Dev Commands
+
+### gulp build
+This command error checks, concatenates, compiles and minifies all your js and scss into the `dist/` folder.
+
+### gulp watch
+This sets your node instance to watch all the js and scss in the src folder for any changes. Upon changes it will automatically run the build command. Note: This command will take over your node instance, you may need to start a new instance if you want to run other commands.
+
+### gulp package
+A bit confusing with all the package talk earlier, but we're not talking about dev packages anymore. This command builds and packages up what you've created into a theme zip file. It will use the project name defined in gulpfile.js on line 1: `var project       = '[project name]';`.
+
+
+## SubTask Commands
+These commands are mostly used within the 3 over arching commands, but can be used individually if desired.
+
+### gulp js
+Error checks, concatenates, compiles, and minifies all js in the `src/js/` folder and outputs into the `dist/js/` folder.
+
+### gulp scss
+Error checks, concatenates, compiles, and minifies all scss in the `src/scss/` folder and outputs into the `dist/css/` folder.
+
+### gulp images
+Compresses images in the `src/images/` folder and output into the `dist/images/` folder.
+
+
+## Process Commands
+These commands are used within other commands, or for special cases. We recommend use of these only for advanced users.
+
+### gulp update
+Pulls Bootstrap, Font-Awesome, and Normalize assets from the node_modules. So if you update your dependencies, you'll want to run this. Note that this will overwrite any changes you've done to the _normalize.scss file.
+
+### gulp buildzips
+Zips each dist folder. Used to prep theme packaging.
+
+### gulp zipfiles
+Collects all the zip files and project root files needed into the main theme zip file.
+
+### gulp cleanup
+Deletes all the zip files under the project root. Used to cleanup the individual zip files created in the theme packaging task.
