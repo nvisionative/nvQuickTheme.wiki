@@ -8,7 +8,7 @@ This command error checks, concatenates, compiles and minifies all your js and s
 This sets your node instance to watch all the js and scss in the src folder for any changes. Upon changes it will automatically run the build command. Note: This command will take over your node instance, you may need to start a new instance if you want to run other commands.
 
 ### gulp package
-A bit confusing with all the package talk earlier, but we're not talking about dev packages anymore. This command builds and packages up what you've created into a theme zip file. It will use the project name defined in gulpfile.js on line 1: `var project       = '[project name]';`.
+A bit confusing with all the package talk earlier, but we're not talking about dev packages anymore. This command builds and packages up what you've created into a theme zip file. It will use the project name defined in gulpfile.js on line 1: `var project = '[project name]';`.
 
 
 ## SubTask Commands
