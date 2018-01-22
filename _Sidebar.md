@@ -5,3 +5,4 @@
 ### Appendix
 * [Dependencies](https://github.com/nvisionative/nvQuickTheme/wiki/Dependencies)
 * [Dev Dependencies](https://github.com/nvisionative/nvQuickTheme/wiki/DevDependencies)
+* [SCSS](https://github.com/nvisionative/nvQuickTheme/wiki/SCSS)
