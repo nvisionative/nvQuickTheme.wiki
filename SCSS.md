@@ -17,22 +17,22 @@ Our organization is solid, but it won't always cover what you have. You will nee
 It's important to keep in mind that order matters when compiling because that's the order it will be in the final css document. If you have scss that is dependent on previous scss, you will need to make sure that it's compiling in the correct order. The current order is as such:
 
 ```scss
-//needs variables first
+// needs variables first
 @import 'variables/variables';
   @import 'breakpoints';
   @import 'colors';
   @import 'type';
 
-//mixins will take variables but then needs to be before any mixin calls
+// mixins will take variables but then needs to be before any mixin calls
 @import 'mixins/mixins';
 
-//normalize.scss is done first to establish it as the baseline but is still easily overwritten
+// normalize.scss is done first to establish it as the baseline but is still easily overwritten
 @import 'components/normalize';
 
-//our baseline file
+// our baseline file
 @import 'base';
 
-//components next in case page overrides on specific components are needed
+// components next in case page overrides on specific components are needed
 @import 'components/components';
   @import 'dnn';
   @import 'buttons';
@@ -42,11 +42,11 @@ It's important to keep in mind that order matters when compiling because that's 
   @import 'helpers';
   @import 'nav';
 
-//pages for template-wide specific styling
+// pages for template-wide specific styling
 @import 'pages/pages';
   @import 'globals';
 
-//and lastly sections with specific styling
+// and lastly sections with specific styling
 @import 'sections/sections';
   @import 'header';
   @import 'footer';
