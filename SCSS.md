@@ -66,7 +66,12 @@ ol ul {
 ```
 
 ### /variables/
-Most scss variables should be located here. Any widely used variables created should be added here.
+Most scss variables should be located here. Any widely used variables created should be added here. Ex:
+```scss
+$primary-color: rgb(236, 61, 70) !default;
+$secondary-color: rgb(0, 165, 225) !default;
+$tertiary-color: rgb(70, 42, 43) !default;
+```
 
 ### /mixins/_mixins.scss
 This file has all the scss mixins used, or any that you want to add. For clarity, mixins are shortcuts used within scss and should not be confused with helper css which are classes setup to use within the DOM. Ex:
