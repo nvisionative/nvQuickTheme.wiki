@@ -13,6 +13,8 @@ First make sure you have navigated to your project by running: `cd [project root
 
 Then run: `npm install yarn` This will install Yarn for your project.
 
+Optionally, you can run `npm install yarn -g` to install yarn globally, that way you don't have to install yarn each time for multiple dev instances.
+
 ### Install Dependencies
 With Yarn installed, and the repo cloned, we can now use that package file.
 
