@@ -2,13 +2,13 @@ Make sure you have navigated to your project root within your node command line.
 ## Main Dev Commands
 
 ### gulp build
-This command error checks, concatenates, compiles and minifies all your js and scss into the `dist/` folder.
+This command error checks, concatenates, compiles and minifies all your js and scss into the `dist/` folder, as well as copies your containers to the correct folder.
 
 ### gulp watch
-This sets your node instance to watch all the js and scss in the src folder for any changes. Upon changes it will automatically run the build command. Note: This command will take over your node instance, you may need to start a new instance if you want to run other commands.
+This sets your node instance to watch all the js and scss in the src folder for any changes, as well as your containers. Upon changes it will automatically run the build command. Note: This command will take over your node instance, you may need to start a new instance if you want to run other commands.
 
 ### gulp package
-A bit confusing with all the package talk earlier, but we're not talking about dev packages anymore. This command builds and packages up what you've created into a theme zip file. It will use the project name defined in gulpfile.js on line 1: `var project = '[project name]';`.
+A bit confusing with all the package talk earlier, but we're not talking about dev packages anymore. This command builds and packages up what you've created into a theme zip file. It will use the project name defined in gulpfile.js on line 1: `var project = '[project name]';` and will deposit the packaged theme in your root folder as a zip file.
 
 
 ## SubTask Commands
