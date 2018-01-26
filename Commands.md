@@ -1,4 +1,4 @@
-Make sure you have navigated to your project root within your node command line. From this point you can use several commands. There are 3 main dev commands, and then several smaller commands for more granular control.
+Make sure you have navigated to your project root within your node command line. From this point you can use several commands. There are a few main dev commands, and then several smaller commands for more granular control.
 ## Main Dev Commands
 
 ### gulp manifest
