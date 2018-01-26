@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Installation](https://github.com/nvisionative/nvQuickTheme/wiki/Installation)
+* [Project Setup](https://github.com/nvisionative/nvQuickTheme/wiki/Project-Setup)
 * [Commands](https://github.com/nvisionative/nvQuickTheme/wiki/Commands)
 
 ### Appendix
