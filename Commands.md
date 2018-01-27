@@ -31,6 +31,9 @@ Compresses images in the `src/images/` folder and output into the `dist/images/`
 ### gulp containers
 Copies the containers to the correct folder for DNN.
 
+
+***
+
 ## Process Commands
 These commands are used within other commands, or for special cases. We recommend use of these only for advanced users.
 
