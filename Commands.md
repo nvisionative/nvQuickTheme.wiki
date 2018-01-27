@@ -14,6 +14,8 @@ This sets your node instance to watch all the js and scss in the src folder for 
 A bit confusing with all the package talk earlier, but we're not talking about dev packages anymore. This command builds and packages up what you've created into a theme zip file. It will deposit the zip file under the `[root]/build/` folder using the information provided in `gulpfile.js`: `[project]_[version]_install.zip`.
 
 
+***
+
 ## SubTask Commands
 These commands are mostly used within the 3 over arching commands, but can be used individually if desired.
 
