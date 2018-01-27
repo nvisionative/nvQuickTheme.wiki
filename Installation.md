@@ -5,10 +5,16 @@ Alternatively, if you are not able to run this in a DNN instance, or don't want 
 
 We recommend running it directly in a DNN instance for full ease-of-use.
 
+
+***
+
 ### Install Node
 Node is a server framework that we use to keep track of all our dependencies and help run our scripts. Head over to [https://nodejs.org/en/](https://nodejs.org/en/) to find out how to install Node.
 
 Once you have Node installed, load up the Node command prompt. This is where you will be running all commands for the environment.
+
+
+***
 
 ### Install Yarn
 Yarn is a package manager that we use to manage all our dependencies quickly and securely.
@@ -18,6 +24,9 @@ First make sure you have navigated to your project by running: `cd [project root
 Then run: `npm install yarn` This will install Yarn for your project.
 
 Optionally, you can run `npm install yarn -g` to install yarn globally, that way you don't have to install yarn each time for multiple dev instances.
+
+
+***
 
 ### Install Dependencies
 With Yarn installed, and the repo cloned, we can now use that package file.
