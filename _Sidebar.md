@@ -16,3 +16,4 @@
 * Change Fonts (coming soon)
 * Change Responsive Breakpoints (coming soon)
 * Optimize Images (coming soon)
+* Troubleshoot node/npm/yarn/gulp issues on Mac (coming soon)
