@@ -19,17 +19,17 @@ Once you have Node installed, load up the Node command prompt. This is where you
 ### Install Yarn
 Yarn is a package manager that we use to manage all our dependencies quickly and securely.
 
-First make sure you have navigated to your project by running: `cd [project root]`
+From the node command line, run: `npm install yarn -g` This will install Yarn globally on your machine. Note that if you run several installations of nvQuickTheme, you will only need to run this command on the first install.
 
-Then run: `npm install yarn` This will install Yarn for your project.
+***
 
-Optionally, you can run `npm install yarn -g` to install yarn globally, that way you don't have to install yarn each time for multiple dev instances.
-
+### Install Gulp
+Gulp is our task script manager and executor. In order for us to run this on command line in any project we're doing, from the node command line, you will need to run: `npm install gulp -g`. This will install Gulp globally on your machine. Note that if you run several installations of nvQuickTheme, you will only need to run this command on the first install.
 
 ***
 
 ### Install Dependencies
-With Yarn installed, and the repo cloned, we can now use that package file.
+With Yarn & Gulp installed, and the repo cloned, we can now use that package file.
 
 Run: `yarn` or `yarn install`
 
