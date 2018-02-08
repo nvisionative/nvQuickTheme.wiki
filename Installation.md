@@ -19,7 +19,7 @@ Once you have Node installed, load up the Node command prompt. This is where you
 ### Install Yarn
 Yarn is a package manager that we use to manage all our dependencies quickly and securely.
 
-From the node command line, run: `npm install yarn -g` This will install Yarn globally on your machine. Note that if you run several installations of nvQuickTheme, you will only need to run this command on the first install.
+Refer to the [yarn installation page](https://yarnpkg.com/en/docs/install) for details on your specific operating system.
 
 ***
 
