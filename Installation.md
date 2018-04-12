@@ -13,6 +13,10 @@ Node is a server framework that we use to keep track of all our dependencies and
 
 Once you have Node installed, load up the Node command prompt. This is where you will be running all commands for the environment.
 
+***
+
+### Install NPM
+NPM is distributed with [Node.js](https://nodejs.org/en/), which means that when you download and install Node.js, you automatically get NPM installed on your computer too.
 
 ***
 
