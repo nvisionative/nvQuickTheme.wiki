@@ -22,6 +22,9 @@ Error checks, concatenates, compiles, and minifies all js in the `src/js/` folde
 ### gulp scss
 Error checks, concatenates, compiles, and minifies all scss in the `src/scss/` folder and outputs into the `dist/css/` folder.
 
+### gulp bscss
+Error checks, concatenates, compiles, and minifies all scss in the `src/assets/bootstrap/scss/` folder and outputs into the `dist/css/` folder.
+
 ### gulp images
 Compresses images in the `src/images/` folder and output into the `dist/images/` folder.
 
@@ -30,21 +33,3 @@ Updates manifest.dnn with the information provided in `project-details.json`. An
 
 ### gulp containers
 Copies the containers to the correct folder for DNN.
-
-
-***
-
-## Process Commands
-These commands are used within other commands, or for special cases. We recommend use of these only for advanced users.
-
-### gulp update
-Pulls Bootstrap, Font-Awesome, and Normalize assets from the node_modules. So if you update your dependencies, you'll want to run this. Note that this will overwrite any changes you've done to the _normalize.scss file.
-
-### gulp buildzips
-Zips each dist folder. Used to prep theme packaging.
-
-### gulp zipfiles
-Collects all the zip files and project root files needed into the main theme zip file.
-
-### gulp cleanup
-Deletes all the zip files under the project root. Used to cleanup the individual zip files created in the theme packaging task.
