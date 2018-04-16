@@ -2,10 +2,10 @@ Make sure you have navigated to your project root within your node command line.
 ## Main Dev Commands
 
 ### gulp build
-This command error checks, concatenates, compiles and minifies all your js and scss into the `dist/` folder, copies your containers to the correct folder, and updates your dnn-manifest.
+This command error checks, concatenates, compiles and minifies all your js and scss into the `dist/` folder, copies your containers to the correct folder, and updates your manifest.dnn.
 
 ### gulp watch
-This sets your node instance to watch all the js and scss in the src folder for any changes, as well as your containers. Upon changes it will automatically run the build command. Note: This command will take over your node instance, you may need to start a new instance if you want to run other commands.
+This sets your node instance to watch all the js and scss in the src folder for any changes, as well as your containers and project-details.json. Upon changes it will automatically run the build command. Note: This command will take over your node instance, you may need to start a new instance if you want to run other commands.
 
 ### gulp package
 A bit confusing with all the package talk earlier, but here we're not talking about dev packages anymore. This command builds and packages up what you've created into a DNN theme installation package (zip file). It will deposit the zip file under the `[root]/build/` folder using the information provided in `gulpfile.js`: `[project]_[version]_install.zip`.
@@ -26,7 +26,7 @@ Error checks, concatenates, compiles, and minifies all scss in the `src/scss/` f
 Compresses images in the `src/images/` folder and output into the `dist/images/` folder.
 
 ### gulp manifest
-Updates your dnn-manifest with the information provided in `gulpfile.js`. Anytime you need to update this information, for example, when changing the version number, you will need to run this command or `gulp build`.
+Updates manifest.dnn with the information provided in `project-details.json`. Anytime you need to update this information, for example, when changing the version number, you will need to run this command or `gulp build`.
 
 ### gulp containers
 Copies the containers to the correct folder for DNN.
