@@ -9,7 +9,7 @@ We recommend running it directly in a DNN instance for full ease-of-use.
 ***
 
 ### Install Node.js
-**Node.js** is a server framework that we use to keep track of all our dependencies and help run our scripts. Head over to [https://nodejs.org/en/](https://nodejs.org/en/) to find out how to install **Node.js**.
+**Node.js** is a server framework that we use to keep track of all our dependencies and help run our scripts. Head over to [https://nodejs.org/en/](https://nodejs.org/en/) to find out how to install **Node.js**.  At this time, we recommend using the latest Long Term Support (LTS) release.
 
 Once you have **Node.js** installed, load up the **Node** command prompt. This is where you will be running all commands for the environment.
 
