@@ -41,7 +41,7 @@ This powerful plugin error checks, concatenates, and minifies scss. We use it fo
 Gulp does tasks asynchronously, which can cause issues when you're looking to do tasks sequentially. This plugin allows us to do just that--sequence tasks.
 
 ### gulp-sourcemaps
-When scss compresses everything into css and is minified, it's almost impossible to tell exactly where the original scss was at unless you remember where you put it. Our current methodology combats most of that confusion because you know what element is being dealt with, and what file it SHOULD be in. Sourcemaps create roadmaps for scss and allows someone debugging to see exactly where the css originated. We don't currently have this implemented.
+When scss compresses everything into css and is minified, it's almost impossible to tell exactly where the original scss was at unless you remember where you put it. Our current methodology combats most of that confusion because you know what element is being dealt with, and what file it SHOULD be in. Sourcemaps create roadmaps for scss and allows someone debugging to see exactly where the css originated.
 
 ### gulp-uglify
 A plugin that helps minify all the things. Since our sass plugin already does that for us, we use this to minify our javascript.
